@@ -1,0 +1,6 @@
+.env
+
+node_modules
+
+archivos/*
+!archivos/readme.md
